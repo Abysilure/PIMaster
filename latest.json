@@ -12,12 +12,14 @@
   "downloads": {
     "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.0/PImasterPlus-0.9.0-win-x64.zip",
     "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.0",
-    "china": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.0"
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.0/PImasterPlus-0.9.0-win-x64.zip",
+    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.0"
   },
-  "chinaDownloadPending": true,
+  "chinaDownloadPending": false,
   "checksum": {
     "algorithm": "SHA-256",
     "value": "d04870f44ece32424bb329f1bc9673d96fdf0de15d54ba21e8d1edff233575b0",
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.0/PImasterPlus-0.9.0-win-x64.zip.sha256"
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.0/PImasterPlus-0.9.0-win-x64.zip.sha256",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.0/PImasterPlus-0.9.0-win-x64.zip.sha256"
   }
 }
