@@ -1,25 +1,39 @@
 {
-  "version": "0.9.2",
-  "publishedAt": "2026-12-14",
+  "version": "0.9.3",
+  "publishedAt": "2026-12-17",
   "releaseNotes": [
-    "玩家数据默认迁移到安装目录 data/，支持整包跨机携带",
-    "ESI 凭证改为便携加密并兼容旧凭据自动升级"
+    "【宁静服】正式支持宁静服（Tranquility）ESI 授权、角色头像、星球同步与全局产能统计，晨曦/曙光/宁静三服现已全部打通",
+    "【编辑器】合成模式支持按天选择维护周期（1/2/3/5/7/10/14 天，默认 3 天），取代原二选一模式",
+    "【编辑器】修复打开既有方案时设施连线断开的问题；清空方案时同步删除原存档",
+    "【角色看板】合成星「补料指南」支持按星球独立选择补料周期（整天档或「补满」），并实时联动「出发前备料清单」",
+    "【利润分析】生产树支持左键框选多节点与顶部批量操作（展开/收起、切换自产/采购），自产绿/采购黄/置灰暗灰一眼区分",
+    "【利润分析】P1 自产节点新增采集星球图标提示；产品与上游原料新增市场成交过低/占比过高 ! 风险提示",
+    "【更新提醒】新增启动静默检版与设置菜单「更新版本」弹窗，支持忽略当前版本红点",
+    "【全局与多语言】全局产能改为按星球净产出汇总；补全多处英文界面翻译",
+    "[Tranquility] Full ESI support for Tranquility (auth, portraits, planet sync & global capacity) alongside Serenity and Infinity",
+    "[Editor] Synthesis mode now supports daily maintenance cycle tiers (1/2/3/5/7/10/14 days, default 3 days)",
+    "[Editor] Fixed broken facility links when opening saved plans; clearing a plan now also removes its saved slot",
+    "[Characters] Synthesis planets now support per-planet refill cycle selection (daily tiers or Fill to full), synced with the pre-departure checklist",
+    "[Profit] Production tree now supports marquee multi-select and batch actions, with clear color coding (Produce / Purchase / Dimmed)",
+    "[Profit] Added extractable planet type hints on P1 Produce nodes and low-volume/high-share ! market warnings",
+    "[Updates] Added silent background update check with settings badge and in-app update dialog",
+    "[Global & i18n] Fixed global capacity to aggregate by per-planet net output; completed English localization"
   ],
   "platform": "win-x64",
-  "archive": "PImasterPlus-0.9.2-win-x64.zip",
-  "sha256": "63c949dbd6a3bd2748d7f737fb091d0218180ec8bcf12ecb9db544088988c778",
-  "size": 18788652,
+  "archive": "PImasterPlus-0.9.3-win-x64.zip",
+  "sha256": "f181c7e3a0d35af9bb8922e144e7ca58f38a2f73d70a559f6ff413a3bb00a854",
+  "size": 18834102,
   "downloads": {
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.2/PImasterPlus-0.9.2-win-x64.zip",
-    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.2",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.2/PImasterPlus-0.9.2-win-x64.zip",
-    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.2"
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip",
+    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.3",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip",
+    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.3"
   },
   "chinaDownloadPending": false,
   "checksum": {
     "algorithm": "SHA-256",
-    "value": "63c949dbd6a3bd2748d7f737fb091d0218180ec8bcf12ecb9db544088988c778",
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.2/PImasterPlus-0.9.2-win-x64.zip.sha256",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.2/PImasterPlus-0.9.2-win-x64.zip.sha256"
+    "value": "f181c7e3a0d35af9bb8922e144e7ca58f38a2f73d70a559f6ff413a3bb00a854",
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip.sha256",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip.sha256"
   }
 }
