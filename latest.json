@@ -1,39 +1,35 @@
 {
-  "version": "0.9.3",
-  "publishedAt": "2026-12-17",
+  "version": "0.9.4",
+  "publishedAt": "2026-12-21",
   "releaseNotes": [
-    "【宁静服】正式支持宁静服（Tranquility）ESI 授权、角色头像、星球同步与全局产能统计，晨曦/曙光/宁静三服现已全部打通",
-    "【编辑器】合成模式支持按天选择维护周期（1/2/3/5/7/10/14 天，默认 3 天），取代原二选一模式",
-    "【编辑器】修复打开既有方案时设施连线断开的问题；清空方案时同步删除原存档",
-    "【角色看板】合成星「补料指南」支持按星球独立选择补料周期（整天档或「补满」），并实时联动「出发前备料清单」",
-    "【利润分析】生产树支持左键框选多节点与顶部批量操作（展开/收起、切换自产/采购），自产绿/采购黄/置灰暗灰一眼区分",
-    "【利润分析】P1 自产节点新增采集星球图标提示；产品与上游原料新增市场成交过低/占比过高 ! 风险提示",
-    "【更新提醒】新增启动静默检版与设置菜单「更新版本」弹窗，支持忽略当前版本红点",
-    "【全局与多语言】全局产能改为按星球净产出汇总；补全多处英文界面翻译",
-    "[Tranquility] Full ESI support for Tranquility (auth, portraits, planet sync & global capacity) alongside Serenity and Infinity",
-    "[Editor] Synthesis mode now supports daily maintenance cycle tiers (1/2/3/5/7/10/14 days, default 3 days)",
-    "[Editor] Fixed broken facility links when opening saved plans; clearing a plan now also removes its saved slot",
-    "[Characters] Synthesis planets now support per-planet refill cycle selection (daily tiers or Fill to full), synced with the pre-departure checklist",
-    "[Profit] Production tree now supports marquee multi-select and batch actions, with clear color coding (Produce / Purchase / Dimmed)",
-    "[Profit] Added extractable planet type hints on P1 Produce nodes and low-volume/high-share ! market warnings",
-    "[Updates] Added silent background update check with settings badge and in-app update dialog",
-    "[Global & i18n] Fixed global capacity to aggregate by per-planet net output; completed English localization"
+    "【新增】支持弹出独立窗口：全局产能、利润分析、编辑器可以单独弹出窗口看，关闭自动回到主窗口。",
+    "【新增】编辑器支持多种布局：采集可选一字形（可旋转）/ 三芒星 / 团簇形，合成可选六芒星 / 团簇形。",
+    "【新增】角色看板支持调列数：设置里可切换 3 / 4 / 5 列并自动记住，角色按授权时间排序。",
+    "【新增】采集支持 5 档重置间隔：去掉手动填速率和总时长，改为直接选 1 / 2 / 3 / 5 / 7 天。",
+    "【改进】默认开启新布局引擎：设置里仍可随时切回原版。",
+    "【改进】采集产率算得更准：改用和游戏一致的衰减公式，并记住本星历史实测数据。",
+    "【改进】库存推演更贴近实际：还在跑的采集器，会按你平时备用方案的周期自动模拟续跑（到期提醒仍按游戏真实时间）。",
+    "【改进】快传和规则防呆：快传开关改成开启自动选档 / 关闭全普通链；禁止仓库比发射平台多；没建链也能提前看升档够不够电和 CPU。",
+    "【改进】AI 助手升级：便携包内置图文指南和知识库，新增按星系查行星。",
+    "【修复】修复料流模拟在冷启动和采集波动时误报断料。",
+    "【修复】修复范式库边界计算误差。",
+    "【修复】修复角色看板星域信息显示异常。"
   ],
   "platform": "win-x64",
-  "archive": "PImasterPlus-0.9.3-win-x64.zip",
-  "sha256": "f181c7e3a0d35af9bb8922e144e7ca58f38a2f73d70a559f6ff413a3bb00a854",
-  "size": 18834102,
+  "archive": "PImasterPlus-0.9.4-win-x64.zip",
+  "sha256": "4f492291c3ee72248c63ef41aa88a6fad38a46c4e9fd323f7311230a1540b819",
+  "size": 38662053,
   "downloads": {
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip",
-    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.3",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip",
-    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.3"
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip",
+    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.4",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip",
+    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.4"
   },
   "chinaDownloadPending": false,
   "checksum": {
     "algorithm": "SHA-256",
-    "value": "f181c7e3a0d35af9bb8922e144e7ca58f38a2f73d70a559f6ff413a3bb00a854",
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip.sha256",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.3/PImasterPlus-0.9.3-win-x64.zip.sha256"
+    "value": "4f492291c3ee72248c63ef41aa88a6fad38a46c4e9fd323f7311230a1540b819",
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip.sha256",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip.sha256"
   }
 }
