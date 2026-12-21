@@ -1,35 +1,25 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "publishedAt": "2026-12-21",
   "releaseNotes": [
-    "【新增】支持弹出独立窗口：全局产能、利润分析、编辑器可以单独弹出窗口看，关闭自动回到主窗口。",
-    "【新增】编辑器支持多种布局：采集可选一字形（可旋转）/ 三芒星 / 团簇形，合成可选六芒星 / 团簇形。",
-    "【新增】角色看板支持调列数：设置里可切换 3 / 4 / 5 列并自动记住，角色按授权时间排序。",
-    "【新增】采集支持 5 档重置间隔：去掉手动填速率和总时长，改为直接选 1 / 2 / 3 / 5 / 7 天。",
-    "【改进】默认开启新布局引擎：设置里仍可随时切回原版。",
-    "【改进】采集产率算得更准：改用和游戏一致的衰减公式，并记住本星历史实测数据。",
-    "【改进】库存推演更贴近实际：还在跑的采集器，会按你平时备用方案的周期自动模拟续跑（到期提醒仍按游戏真实时间）。",
-    "【改进】快传和规则防呆：快传开关改成开启自动选档 / 关闭全普通链；禁止仓库比发射平台多；没建链也能提前看升档够不够电和 CPU。",
-    "【改进】AI 助手升级：便携包内置图文指南和知识库，新增按星系查行星。",
-    "【修复】修复料流模拟在冷启动和采集波动时误报断料。",
-    "【修复】修复范式库边界计算误差。",
-    "【修复】修复角色看板星域信息显示异常。"
+    "修正了采集模式下爆仓提醒的口径。",
+    "优化了某些UI交互体验。"
   ],
   "platform": "win-x64",
-  "archive": "PImasterPlus-0.9.4-win-x64.zip",
-  "sha256": "4f492291c3ee72248c63ef41aa88a6fad38a46c4e9fd323f7311230a1540b819",
-  "size": 38662053,
+  "archive": "PImasterPlus-0.9.5-win-x64.zip",
+  "sha256": "839a5f7a7993ec16b455796c0abd45cd9695590cc5a454a92ec658ca74bdcdd3",
+  "size": 38662907,
   "downloads": {
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip",
-    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.4",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip",
-    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.4"
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip",
+    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.5",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip",
+    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.5"
   },
   "chinaDownloadPending": false,
   "checksum": {
     "algorithm": "SHA-256",
-    "value": "4f492291c3ee72248c63ef41aa88a6fad38a46c4e9fd323f7311230a1540b819",
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip.sha256",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.4/PImasterPlus-0.9.4-win-x64.zip.sha256"
+    "value": "839a5f7a7993ec16b455796c0abd45cd9695590cc5a454a92ec658ca74bdcdd3",
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip.sha256",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip.sha256"
   }
 }
