@@ -1,25 +1,24 @@
 {
-  "version": "0.9.5",
-  "publishedAt": "2026-12-21",
+  "version": "0.9.6",
+  "publishedAt": "2026-12-23",
   "releaseNotes": [
-    "修正了采集模式下爆仓提醒的口径。",
-    "优化了某些UI交互体验。"
+    "修复了少量已知问题"
   ],
   "platform": "win-x64",
-  "archive": "PImasterPlus-0.9.5-win-x64.zip",
-  "sha256": "839a5f7a7993ec16b455796c0abd45cd9695590cc5a454a92ec658ca74bdcdd3",
-  "size": 38662907,
+  "archive": "PImasterPlus-0.9.6-win-x64.zip",
+  "sha256": "b2c788d9490c6c8ddc1a3cfba96171215ae046a69aead1a53e30ce82f3cf0802",
+  "size": 38663974,
   "downloads": {
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip",
-    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.5",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip",
-    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.5"
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.6/PImasterPlus-0.9.6-win-x64.zip",
+    "releasePage": "https://github.com/Abysilure/PIMaster/releases/tag/v0.9.6",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.6/PImasterPlus-0.9.6-win-x64.zip",
+    "chinaReleasePage": "https://cnb.cool/Abysilure/Pimaster/-/releases/tag/v0.9.6"
   },
   "chinaDownloadPending": false,
   "checksum": {
     "algorithm": "SHA-256",
-    "value": "839a5f7a7993ec16b455796c0abd45cd9695590cc5a454a92ec658ca74bdcdd3",
-    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip.sha256",
-    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.5/PImasterPlus-0.9.5-win-x64.zip.sha256"
+    "value": "b2c788d9490c6c8ddc1a3cfba96171215ae046a69aead1a53e30ce82f3cf0802",
+    "github": "https://github.com/Abysilure/PIMaster/releases/download/v0.9.6/PImasterPlus-0.9.6-win-x64.zip.sha256",
+    "china": "https://cnb.cool/Abysilure/Pimaster/-/releases/download/v0.9.6/PImasterPlus-0.9.6-win-x64.zip.sha256"
   }
 }
